@@ -8,7 +8,7 @@
 ; (see .github/workflows/build-installer.yml for the CI build)
 
 #define MyAppName "NT8 Auto-Login"
-#define MyAppVersion "1.0.2"
+#define MyAppVersion "1.1.0"
 #define MyAppPublisher "Laith Sinawi"
 ; NinjaTrader's own default install location. Shortcuts point their icon
 ; here (into NinjaTrader.exe's own icon resource) instead of bundling a
