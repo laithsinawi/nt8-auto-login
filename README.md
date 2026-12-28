@@ -70,6 +70,22 @@ Then create a shortcut with:
   Your username field already autofills on its own, so this script leaves it
   alone.
 
+## Workspace backup
+
+Before it starts NinjaTrader, the launcher runs `NT8-WorkspaceGuard.ps1`:
+
+- It saves a dated copy of each workspace that changed since the last backup,
+  in `Documents\NinjaTrader 8\WorkspaceGuard`, and keeps the newest 30 per
+  workspace.
+- NT8 sometimes saves a chart window with no tabs, which then comes back
+  blank. If that happens, the window is restored from the newest good backup
+  that has it. If no backup has it, it's left as is. The damaged file is kept
+  next to the backups.
+- What it did is written to `guard.log` in the same folder.
+
+It's skipped if NinjaTrader is already running, and a problem with it never
+stops NinjaTrader from launching.
+
 ## Updating or removing the saved password
 
 - **Change it:** re-run the **Set Up NT8 Credential** shortcut (or
